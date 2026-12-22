@@ -4,4 +4,4 @@ Site profissional de exemplo para academias, usado na prospecção de leads da P
 
 Arquivo autocontido (`index.html`, com fotos e vídeo embutidos em base64), publicado na Vercel a partir deste repositório.
 
-Nome, preços e horários são de exemplo, prontos para trocar pelos dados de cada academia. WhatsApp de contato: (87) 99637-1946.
+Nome, preços e horários são de exemplo, prontos para trocar pelos dados de cada academia. WhatsApp de contato: (87) 98847-4033.
